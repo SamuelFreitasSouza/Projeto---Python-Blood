@@ -1,0 +1,12 @@
+
+fn calcular_media(nota1: f64, nota2: f64) -> f64 {
+    (nota1 + nota2) / 2.0
+}
+
+fn main() -> u8 needs { std.sys.Stdio } fails { std.sys.IoError } {
+    let n1: f64 = 6.0;
+    let n2: f64 = 8.0;
+    let media: f64 = calcular_media(n1, n2);
+    std.sys.Stdio.write_out("${media}\n")?;
+    0
+}
